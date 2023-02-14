@@ -17,7 +17,7 @@ store = {
         ownerData,
       },
     },
-   userSpots: {
+    userSpots: {
       [spotId]: {
         spotData,
       },
