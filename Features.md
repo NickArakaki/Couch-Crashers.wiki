@@ -17,6 +17,7 @@
     - At least one image to provide as a preview
 
 # Reviews
+* Couch Crashers wants to encourage users to leave feedback about their experiences in the form of a review to help others make informed decisions about where the best places to stay are.
 * Logged in users are can post reviews for other spots
 * Logged in users may NOT leave reviews on spots they own
 * Logged in users may NOT have more than one review per spot
