@@ -25,4 +25,25 @@
 * Logged in users may NOT leave reviews on spots they own
 * Logged in users may NOT have more than one review per spot
 
+# Upcoming Features
 
+## Spot Images
+* Spot owners will be able add and delete spot images for their spots
+* There will need to be AT LEAST one photo per spot to be used as a preview image
+
+## Reviews
+* Logged in users will be able to update their reviews
+* Logged in users will be able to provide up to 10 images per review
+
+## Bookings
+* Logged in users will be able to make reservations for spots
+* Logged in users will be able to update their reservations if there are no conflicting reservations
+* Logged in users will be able to cancel their reservations if their reservation has not started
+* Spot owners will be able to who reserved their spot and when
+
+## Search
+* Users will be able to search for spots and query their search with the following parameters
+    * number of spots per page
+    * minimum and maximum latitude
+    * minimum and maximum longitude
+    * minimum and maximum price per night
