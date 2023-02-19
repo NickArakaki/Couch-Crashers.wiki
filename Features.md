@@ -16,4 +16,9 @@
     - Base Price per Night
     - At least one image to provide as a preview
 
+# Reviews
+* Logged in users are can post reviews for other spots
+* Logged in users may NOT leave reviews on spots they own
+* Logged in users may NOT have more than one review per spot
+
 
