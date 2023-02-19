@@ -19,6 +19,9 @@
 # Reviews
 * Couch Crashers wants to encourage users to leave feedback about their experiences in the form of a review to help others make informed decisions about where the best places to stay are.
 * Logged in users are can post reviews for other spots
+* Each review must include: 
+    * A review at least 10 characters in length
+    * A star rating from 1 to 5
 * Logged in users may NOT leave reviews on spots they own
 * Logged in users may NOT have more than one review per spot
 
