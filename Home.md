@@ -1,4 +1,4 @@
-# Welcome to the Couch-Crashers wiki!
+# Welcome to the Couch Crashers wiki!
 
 ## [API Documentation](https://github.com/NickArakaki/Couch-Crashers/wiki/API-routes)
 API routes used to interact with the database.
