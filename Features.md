@@ -6,11 +6,14 @@
 * Users can log out any time and be will be redirected to the landing page.
 
 # Spots
-* Couch Crashers is an app designed to allow users to post available lodging for travelers. 
+* Couch Crashers is an app designed to allow users to post available lodging for travelers.
 * Logged in users can post a spot that is available for others to use during their travels.
 * Logged in users can also update or delete their spots as time goes on, granting users more control of their listings as changes may occur.
 * Each spot is is required to have the following:
-- Address
-- Description of at least 30 characters
+    - Address
+    - Description of at least 30 characters
+    - A Name
+    - Base Price per Night
+    - At least one image to provide as a preview
 
 
